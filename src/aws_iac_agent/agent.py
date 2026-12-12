@@ -9,6 +9,8 @@ from typing import Any
 
 import litellm
 
+litellm.drop_params = True
+
 from aws_iac_agent.prompts import SYSTEM_PROMPT
 from aws_iac_agent.tools import OPENAI_TOOLS, TOOL_REGISTRY
 
